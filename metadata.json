@@ -1,0 +1,7 @@
+{
+  "name": "Learn with Faisal - The Geology Encyclopedia",
+  "description": "A comprehensive A-to-Z global geology learning platform covering 17 modules from basics to advanced university levels, including interactive timelines and global case studies.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
